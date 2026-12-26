@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:https="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>MY first Website</title>
+
+</head>
+<style>
+    body{
+        background-color: #121826;
+        color: white;
+    }
+    h1 {
+        font-size: 45px;
+        color: #60a5fa;
+        text-align: center;
+    }
+    button{
+        background-color: #2563eb;
+        color: white;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+
+    }
+    button:hover {
+        background-color: #1d4ed8;
+        transform: scale(1.05);
+    }
+    .card{
+        background-color: #1E293B;
+        width: 400px;
+        padding: 30px;
+        border-radius: 15px;
+        margin: 50px auto;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        animation: fadeIn 0.8s ease;
+        margin-bottom: 40px;
+
+
+    }
+    .card img {
+        width: 100%;
+        max-width: 300px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 20px;
+        border: 3px solid #ff69b4;
+        box-shadow: 0 0 25px rgba(255, 105, 180, 0.5);
+        margin: 15px auto;
+    }
+    .card:hover{
+        transform: translateY(-5px);
+        transition: 0.3s;
+
+    }
+    @keyframes fadeIn {
+        from{
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    @media (max-width: 600px) {
+        .navbar {
+            flex-direction: column;
+            gap: 15px;
+            padding: 15px;
+
+
+        }
+        .navbar a {
+            margin: 0 8px;
+        }
+        .card {
+            width: 85%;
+            box-sizing: border-box;
+        }
+
+    }
+    .navbar{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 40px;
+        background-color: #1e293b;
+        border-radius: 12px;
+        border-bottom: 2px solid #60a5fa;
+    }
+
+
+    .navbar h2{
+        color: #60a5fa;
+    }
+
+    .navbar a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 16px;
+
+    }
+
+    .navbar a:hover {
+        color: #60a5fa;
+        transition: 0.3s;
+
+    }
+    @keyframes surprise {
+        from {
+            opacity: 0;
+            transform: scale(0.7);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    #surprisePhoto,
+    #surpriseText {
+        animation: surprise 1s ease;
+    }
+    #giftCard {
+        background: linear-gradient(135deg, #ffe0ec, #ffffff);
+        border: 2px solid #ff69b4;
+        border-radius: 20px;
+        padding: 25px;
+        margin: 25px auto;
+        max-width: 350px;
+        box-shadow: 0 5px 25px rgba(255, 105, 180, 0.3);
+        animation: surprise 1s ease;
+        color: #333333;
+    }
+
+    #giftCard h1 {
+        color: #e60073;
+        font-size: 45px;
+    }
+
+    #giftCard h2 {
+        color: #d63384;
+    }
+    #giftCard p {
+        color: #333333;
+    }
+
+    #giftCard h1 {
+        color: #e60073;
+    }
+
+    #giftCard h2 {
+        color: #d63384;
+    }
+
+
+</style>
+<meta charset="UTF-8F">
+<body>
+<header class="navbar">
+    <h2>My Website</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#contact">Contact</a>
+
+
+    </nav>
+
+</header>
+<div class="card" id="home">
+
+    <h1>Самая красивая девушка ❤️</h1>
+
+<p>У меня есть для тебя кое-что особенное...</p>
+    <p id="hearts" style="display: none; font-size: 30px;">❤️ 💕 ❤️ 💗 ❤️</p>
+    <img id="surprisePhoto" src="girl.jpg.jpg" alt="Самая красивая девушка" style="display: none;">
+    <p id="surpriseText" style="display: none;">Вот и последний гномик пришёл 🎁</p>
+
+    <div id="giftCard" style="display: none;">
+        <h2>🎁 Твой подарок!</h2>
+        <h1>50 €</h1>
+        <p>Подарочная карта SHEIN ❤️</p>
+        <p>Ты заслуживаешь самого лучшего!</p>
+    </div>
+<button>Открыть сюрприз 🎁</button>
+<p id="message"></p>
+</div>
+<div class="card" id="about">
+
+    <h1>About Us</h1>
+
+    <p>This is the about section of my Website</p>
+
+</div>
+<div class="card" id="contact">
+    <h1>Contact</h1>
+
+    <p>You can contact us here.</p>
+</div>
+<script>
+
+    document.querySelector("button").onclick = function() {
+
+        document.getElementById("message").textContent = "";
+
+        document.querySelector("button").textContent = "Clicked!";
+
+        document.getElementById("surprisePhoto").style.display = "block";
+
+        document.getElementById("hearts").style.display = "block";
+
+        document.getElementById("giftCard").style.display = "block";
+
+        document.getElementById("surpriseText").style.display = "block";
+
+    };
+</script>
+
+</body>
+</html>
